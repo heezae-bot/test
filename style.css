@@ -242,7 +242,9 @@ row-gap: 12vh;
 }
 
 .frame .ph { aspect-ratio: 2.39 / 1; }
+
 .film .f1 { grid-column: 1 / 12; }
+.film .f1 img { object-position: center 85%; }
 .film .f2 { grid-column: 3 / 13; }
 .film .f3 { grid-column: 2 / 10; }
 .film .f4 { grid-column: 4 / 13; }
